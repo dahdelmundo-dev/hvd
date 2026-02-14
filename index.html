@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT Valentine's Day Card</title>
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #1e1e2f;
+    font-family: 'Courier New', monospace;
+    color: #fff;
+    overflow: hidden;
+  }
+
+  .card {
+    text-align: center;
+    animation: fadeIn 2s ease-in;
+  }
+img {
+    max-width: 500px;
+    width: 90%;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  }
+
+  .message {
+    font-size: 1.2rem;
+    color: #ff99cc;
+    line-height: 1.5;
+  }
+
+  .code {
+    color: #33ffcc;
+    margin-top: 15px;
+    font-size: 1rem;
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1) rotate(-45deg); }
+    50% { transform: scale(1.2) rotate(-45deg); }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5DhdE0gHhpdyag4AhDoy67tfXs1AwV2TOv4a8q6EsXMxmUB4T_N-B7Fg&s" alt="Heart-Shaped Flower Bouquet">
+    <div class="message">
+      Happy Valentine's Day Cindet!❤️ <br>
+      May your connections be strong,<br>
+      your bugs be few,<br>
+      and your servers always run smoothly.
+    </div>
+    <div class="code">
+      if (you == mine) {<br>
+      &nbsp;&nbsp;heart.send(love);<br>
+      }
+    </div>
+  </div>
+</body>
+</html>
